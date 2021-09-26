@@ -1,0 +1,44 @@
+# Using dosboxece-opl
+
+Once you have obtained or compiled the binaries the usage is very simple. Upon running the executable a configuration file will be created, just like Dosbox and DosboxECE. Usually located at: '~\.dosbox\dosbox-ECE-OPL.conf'.
+
+## Configuration
+In the configuration file you will find some new and different settings:
+- oplemu: Provider for the OPL emulation. compat might provide better quality (see oplrate as well).
+  - Possible values: default, compat, fast, mame, nuked, **opl2lpt, opl3lpt, opl2board, opl3duoboard**.
+- **oplport**: Parallel or Serial port of the OPL2/3 Audio Board only
+  - Examples: ttyACM0, ttyS0, parport0, etc. There is no need to include '/dev/' in front of them.
+  - only valid if oplemu=opl2board, opl3duo, opl2lpt, opl3lpt
+  - When any opl2 only device is selected, opl2mode is automatically set to opl2.
+- **oplbaudrate**: Serial port baud rate of the OPL2/3 audio board only
+  - Examples: 115200(default), 213400, 400000, etc
+  - This field only applies to the OPL2Audio and OPL3Duo! boards
+
+### Serial Example with OPL3Duo!
+```
+[sblaster]
+...
+oplemu      = opl3duoboard
+oplport     = ttyACM0
+oplbaudrate = 115200
+...
+```
+
+### Parallel Port Example with OPL3LPT board
+```
+[sblaster]
+...
+oplemu      = opl3lpt
+oplport     = parport0
+oplbaudrate = 115200 #this valued is ignored when using parallel port
+...
+```
+### Serial Example with OPL2Audio board
+```
+[sblaster]
+...
+oplemu      = opl3duoboard
+oplport     = ttyUSB0
+oplbaudrate = 115200
+...
+```
