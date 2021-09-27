@@ -37,7 +37,7 @@ oplbaudrate = 115200 #this valued is ignored when using parallel port
 ```
 [sblaster]
 ...
-oplemu      = opl3duoboard
+oplemu      = opl2board
 oplport     = ttyUSB0
 oplbaudrate = 115200
 ...
