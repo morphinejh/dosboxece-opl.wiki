@@ -51,3 +51,22 @@ oplport     = ttyUSB0
 oplbaudrate = 115200
 ...
 ```
+## DosboxECE Configuration File Suggestions
+- Make sure you have a sound font file (.sf2) and its location specified
+```
+[midi]
+...
+fluid.soundfont = /home/SomeUser/Music/sf2/SomeSoundfont.sf2
+...
+```
+- I suggest running the mt32 on a seperate thread.
+  - this is basically required on a Raspberry Pi for usability.
+- Make sure you have obtained the MT-32 roms and defined their location in the configuration file.
+```
+[midi]
+...
+mt32.romdir     = /home/SomeUser/roms
+...
+mt32.thread     = true
+...
+```
