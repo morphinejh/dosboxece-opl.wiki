@@ -2,6 +2,15 @@
 
 Once you have obtained or compiled the binaries the usage is very simple. Upon running the executable a configuration file will be created, just like Dosbox and DosboxECE. Usually located at: '~\.dosbox\dosbox-ECE-OPL.conf'.
 
+## Required Libraries
+Please make sure you have the following libraries installed before running the `dosbox` executable.
+- `libsdl1.2debian`
+- `libfluidsynth2`
+- `libieee1284`
+- `libsdl-net1.2`
+- `libmt32emu`
+   - You will probably need to compile this yourself. See the Compiling section of this wiki.
+
 ## Configuration
 In the configuration file you will find some new and different settings:
 - oplemu: Provider for the OPL emulation. compat might provide better quality (see oplrate as well).
