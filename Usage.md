@@ -1,6 +1,6 @@
 # Using dosboxece-opl
 
-Once you have obtained or compiled the binaries the usage is very simple. Upon running the executable a configuration file will be created, just like Dosbox and DosboxECE. Usually located at: '~\.dosbox\dosbox-ECE-OPL.conf'.
+Once you have obtained or compiled the binaries the usage is very simple. Upon running the executable a configuration file will be created, just like Dosbox and DosboxECE. Usually located at: `~\.dosbox\dosbox-ECE-OPL.conf`.
 
 ## Required Libraries
 Please make sure you have the following libraries installed before running the `dosbox` executable.
