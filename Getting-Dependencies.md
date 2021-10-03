@@ -6,20 +6,7 @@ It assumes your Linux Distro has all the libraries available with the exception 
 ```
 #!/bin/bash
 set -x
-cd ~/
-sudo apt install libsdl1.2debian libfluidsynth2 binutils gcc g++ cmake
-#Ensure you alter the Munt release to the newest version
-#and change the appropriate file names below.
-mkdir ~/src
-cd src
-wget https://github.com/munt/munt/archive/refs/tags/libmt32emu_2_5_3.tar.gz
-tar -xvzf libmt32emu_2_5_3.tar.gz
-mkdir ~/src/munt-libmt32emu_2_5_3/mt32emu/build
-cd ~/src/munt-libmt32emu_2_5_3/mt32emu/build
-cmake ..
-make -j4
-sudo make install
-sudo ldconfig
+sudo apt install libsdl1.2debian libsdl-net1.2 libfluidsynth2 libieee1284
 ```
 
 #### Make sure edit the `dosbox-ECE-OPL.conf` file to further configure dosbox!
