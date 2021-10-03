@@ -1,4 +1,4 @@
-# Bash Script for Dependencies
+# Bash Script Example for Dependencies
 The following is a simple bash script that should grab all the dependencies required to run the ***compiled binary*** release on a Debian.
 - Test on Ubuntu x86_64 and Raspberry Pi 4
 
