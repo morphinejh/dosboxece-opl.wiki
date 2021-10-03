@@ -22,13 +22,13 @@ If this is your first time compiling DosboxECE-OPL here are some general steps t
 - `libglib2.0-dev`
 ### Needed Libraries
 Compile or install *`sudo apt install`* the following libraries and their dependencies.
-- `libsdl1.2debian`
+- `libsdl1.2debian-dev`
   - This is usually pre-installed on Raspbeery PI OS
-- `libsdl-net1.2`
-- `libfluidsynth2`
+- `libsdl-net1.2-dev`
+- `libfluidsynth2, libfluidsynth-dev`
   - This is usually pre-installed on Raspbeery PI OS
   - Usually very old in the distro's, I would compile from source.
-- `libieee1284`
+- `libieee1284-dev`
 - `libasound-dev`
   - This is usually pre-installed on Raspbeery PI OS
 - `libpulse-dev`
