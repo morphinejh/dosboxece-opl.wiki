@@ -28,7 +28,7 @@ Compile or install *`sudo apt install`* the following libraries and their depend
 - `libfluidsynth2, libfluidsynth-dev`
   - This is usually pre-installed on Raspbeery PI OS
   - Usually very old in the distro's, I would compile from source.
-- `libieee1284-dev`
+- `libieee1284-3-dev`
 - `libasound-dev`
   - This is usually pre-installed on Raspbeery PI OS
 - `libpulse-dev`
