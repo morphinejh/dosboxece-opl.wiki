@@ -18,6 +18,7 @@ If this is your first time compiling DosboxECE-OPL here are some general steps t
 - `gcc`
 - `g++`
 - `make`
+- `automake`
 - `cmake`
 - `libglib2.0-dev`
 ### Needed Libraries
