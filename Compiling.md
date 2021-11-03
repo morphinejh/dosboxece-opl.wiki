@@ -20,6 +20,7 @@ If this is your first time compiling DosboxECE-OPL here are some general steps t
 - `make`
 - `automake`
 - `cmake`
+- `libtools`
 - `libglib2.0-dev`
 ### Needed Libraries
 Compile or install *`sudo apt install`* the following libraries and their dependencies.
