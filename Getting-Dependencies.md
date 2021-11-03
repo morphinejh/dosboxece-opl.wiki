@@ -2,7 +2,8 @@
 The following is a simple bash script that should grab all the dependencies required to run the ***compiled binary*** release on a Debian.
 - Test on Ubuntu x86_64 and Raspberry Pi 4
 
-It assumes your Linux Distro has all the libraries available with the exception of `libmt32emu` which is downloaded and built.
+It assumes your Linux Distro has all the libraries available with the exception of `libmt32emu`.
+- `libmt32emu` is compiled static in the binaries but the source and `lib.a` file is included.
 ```
 #!/bin/bash
 set -x
