@@ -31,12 +31,13 @@ Compile or install *`sudo apt install`* the following libraries and their depend
   - This is usually pre-installed on Raspbeery PI OS
   - Usually very old in the distro's, I would compile from source.
 - `libieee1284-3-dev`
-- `libasound-dev`
+- `libasound-dev` or `libasound2-dev`
   - This is usually pre-installed on Raspbeery PI OS
 - `libpulse-dev`
   - This is usually pre-installed on Raspbeery PI OS
 - `libmt32emu`
   - Most likely needs to be compiled from source. See below.
+  - For static builds use `cmake -DBUILD_SHARED_LIBS=OFF`
 - **Optional** `qt5-default`
   - This is only needed for the GUI for Munt MT-32 emulator. It is not strictly required.
 
