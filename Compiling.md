@@ -40,6 +40,7 @@ Compile or install *`sudo apt install`* the following libraries and their depend
   - For static builds use `cmake -DBUILD_SHARED_LIBS=OFF`
 - **Optional** `qt5-default`
   - This is only needed for the GUI for Munt MT-32 emulator. It is not strictly required.
+  - New Debian builds don't have this package. Alternative package set is `qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools`
 
 ### Munt MT-32 Emulator
 The last library you need is probably not available as a package and will need to be compiled.
