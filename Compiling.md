@@ -27,7 +27,7 @@ Compile or install *`sudo apt install`* the following libraries and their depend
 - `libsdl1.2debian-dev`
   - This is usually pre-installed on Raspbeery PI OS
 - `libsdl-net1.2-dev`
-- `libfluidsynth2, libfluidsynth-dev`
+- `libfluidsynth3, libfluidsynth-dev`
   - This is usually pre-installed on Raspbeery PI OS
   - Usually very old in the distro's, I would compile from source.
 - `libieee1284-3-dev`
