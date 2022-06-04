@@ -76,3 +76,23 @@ mt32.romdir     = /home/SomeUser/roms
 mt32.thread     = true
 ...
 ```
+## Does fluidsynth make static/crackly noises when playing midi files?
+- [Reference information](https://wiki.archlinux.org/title/PulseAudio/Troubleshooting)
+- The newer implementation of the PulseAudio sound server uses timer-based audio scheduling instead of the traditional, interrupt-driven approach.Timer-based scheduling may expose issues in some ALSA drivers. On the other hand, other drivers might be glitchy without it on, so check to see what works on your system.
+- To turn timer-based scheduling off add `tsched=0` in `/etc/pulse/default.pa:`
+     - `sudo nano /etc/pulse/default.pa`
+
+Look For:
+```
+load-module module-udev-detect 
+```
+Change it to:
+```
+load-module module-udev-detect tsched=0
+```
+Then restart your computer, or just the PulseAudio server:
+```
+$ pulseaudio -k
+$ pulseaudio --start
+```
+Do the reverse to enable timer-based scheduling, if not already enabled by default.
