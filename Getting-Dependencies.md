@@ -7,7 +7,7 @@ It assumes your Linux Distro has all the libraries available with the exception 
 ```
 #!/bin/bash
 set -x
-sudo apt install libsdl1.2debian libsdl-net1.2 libfluidsynth2 libieee1284-3
+sudo apt install libsdl1.2debian libsdl-net1.2 libfluidsynth3 libieee1284-3
 ```
 
 #### Make sure edit the `dosbox-ECE-OPL.conf` file to further configure dosbox!
