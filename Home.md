@@ -11,7 +11,7 @@ Ensure your user is added to the `lp` group for parallel port access.
 ## Required Libraries
 Please make sure you have the following libraries installed before running the `dosbox` executable.
 - `libsdl1.2debian`
-- `libfluidsynth2`
+- `libfluidsynth3`
 - `libieee1284-3`
 - `libsdl-net1.2`
 - `libmt32emu`
