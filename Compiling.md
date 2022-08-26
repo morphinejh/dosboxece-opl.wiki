@@ -18,9 +18,11 @@ If this is your first time compiling DosboxECE-OPL here are some general steps t
 - `gcc`
 - `g++`
 - `make`
-- `automake`
+- `cmake`
+- `autoconf`
 - `cmake`
 - `libtools`
+- `libc-dev`
 - `libglib2.0-dev`
 ### Needed Libraries
 Compile or install *`sudo apt install`* the following libraries and their dependencies.
@@ -36,7 +38,7 @@ Compile or install *`sudo apt install`* the following libraries and their depend
 - `libpulse-dev`
   - This is usually pre-installed on Raspbeery PI OS
 - `libmt32emu`
-  - Most likely needs to be compiled from source. See below.
+  - Most likely needs to be compiled from source. Now statically build in releases.
   - For static builds use `cmake -DBUILD_SHARED_LIBS=OFF`
 - **Optional** `qt5-default`
   - This is only needed for the GUI for Munt MT-32 emulator. It is not strictly required.
